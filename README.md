@@ -1,3 +1,5 @@
+
+
 # 多跳車載網路叢集之貪婪演算法
 ## Multi-hop VANET-Clustering Algorithm Using Greedy Method
 <hr>
@@ -180,7 +182,7 @@
 > >     LET σ TO standard deviation LLT of other chil-dren
 > >     IF LLT(child, C) <  μ – 2* σ THEN
 > >             make child GOTO EVENT_TIMEUP(Force)
-> >             CAR_DISCONNECT(C, parent)
+> >             CAR_DISCONNECT(child, C)
 > >         END IF
 > > END FOR
 > > ```
